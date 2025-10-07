@@ -15,7 +15,7 @@
 - Core orchestrator of elements
 ### [Genesis Devtools](https://github.com/infraguys/genesis_devtools)
 - Development tools for Genesis Core
-- Main usage: build images
+- Main usage: build images and manifests, backups, run stands
 
 ## 🌐 PaaS Elements (Services)
 
